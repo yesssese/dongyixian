@@ -30,3 +30,7 @@ header p:not(.bio),.edu div { text-wrap:balance }
 header p:not(.bio){font-size:14px}
 header{background-image:linear-gradient(90deg,#faf6eef5,#faf6eebf 65%,#faf6ee78),url(img/00.webp)}
 }
+/* 校级竞赛及其他荣誉的文字居中 */
+.seven article {
+    text-align: center;
+}
